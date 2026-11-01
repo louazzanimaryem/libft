@@ -13,7 +13,6 @@
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <fcntl.h>
 # include <stddef.h>
 # include <stdint.h>
 # include <stdlib.h>
